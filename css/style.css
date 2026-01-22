@@ -1,0 +1,420 @@
+/* Общие стили */
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.logopng {
+  width: 40px;
+  height: 40px;
+}
+
+body {
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Шапка сайта */
+header {
+  background-color: #4a6fa5;
+  color: white;
+  padding: 15px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #fff;
+  text-decoration: none;
+}
+.logo::before {
+  margin-right: 8px;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.header-actions {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.search-input {
+  padding: 6px 10px;
+  border-radius: 4px;
+  border: none;
+}
+
+.btn {
+  background-color: #4da71f;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Слайдер найденных животных */
+.slider-section {
+  padding: 40px 0;
+  background-color: #fff;
+}
+
+.slider {
+  position: relative;
+  max-width: 800px;
+  margin: 0 auto;
+  background: #f0f4f8;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.slide {
+  display: flex;
+  gap: 20px;
+}
+
+.slide img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.slide-info h3 {
+  margin-bottom: 10px;
+  color: #4a6fa5;
+}
+
+.slide-info p {
+  margin-bottom: 15px;
+  line-height: 1.5;
+}
+
+.dots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: #ccc;
+}
+
+.dot.active {
+  background-color: #4a6fa5;
+}
+
+/* Быстрый поиск */
+.quick-search {
+  padding: 30px 0;
+  text-align: center;
+  background-color: #eef2f7;
+}
+
+.quick-search input {
+  padding: 10px;
+  width: 300px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  margin-right: 10px;
+}
+
+/* Факты о компании */
+.facts {
+  padding: 40px 0;
+  background-color: #fff;
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.fact-item {
+  text-align: center;
+  max-width: 200px;
+}
+
+.fact-icon {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.search-filter-section {
+  padding: 30px 0;
+  background: #f0f4f8;
+  text-align: center;
+}
+
+.search-filter-form {
+  max-width: 600px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.search-filter-form input,
+.search-filter-form select {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  width: 100%;
+}
+
+.search-filter-form .btn {
+  background: #4da71f;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 10px;
+  font-weight: bold;
+}
+
+/* Карточки найденных животных */
+.cards-section {
+  padding: 40px 0;
+  background-color: #f9f9f9;
+}
+
+.cards-section h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 15px;
+}
+
+.card-meta {
+  font-size: 14px;
+  color: #666;
+  margin: 5px 0;
+}
+
+.user-type {
+  font-size: 12px;
+  color: #888;
+}
+
+/* Форма поиска */
+.search-form-section {
+  padding: 40px 0;
+  background-color: #eef2f7;
+}
+
+.search-form-section h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.search-form {
+  max-width: 600px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.search-form input,
+.search-form select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* Отзывы */
+.reviews-section {
+  padding: 40px 0;
+  background-color: #fff;
+}
+
+.reviews-section h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.review-slider {
+  max-width: 700px;
+  margin: 0 auto;
+  background: #f0f4f8;
+  padding: 20px;
+  border-radius: 10px;
+  position: relative;
+}
+
+.review {
+  display: flex;
+  gap: 20px;
+}
+
+.review img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.review-text h4 {
+  margin-bottom: 5px;
+}
+
+.review-date {
+  font-size: 12px;
+  color: #888;
+}
+
+.review-dots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.review-dot {
+  width: 10px;
+  height: 10px;
+  background: #ccc;
+  border-radius: 50%;
+}
+
+.review-dot.active {
+  background: #4da71f;
+}
+
+/* Подписка */
+.subscribe-section {
+  padding: 40px 0;
+  background-color: #4a6fa5;
+  color: white;
+  text-align: center;
+}
+
+.subscribe-section h2 {
+  margin-bottom: 20px;
+}
+
+.subscribe-form {
+  max-width: 500px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.subscribe-form input[type="email"] {
+  padding: 10px;
+  border: none;
+  border-radius: 4px;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: 14px;
+  color: white;
+}
+
+.checkbox-label input {
+  margin: 0;
+}
+
+/* Подвал */
+footer {
+  background-color: #2c3e50;
+  color: white;
+  padding: 30px 0;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.footer-contact p {
+  margin: 5px 0;
+}
+
+.footer-nav ul {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.footer-nav a {
+  color: #ddd;
+  text-decoration: none;
+}
+
+/* Ссылка-обёртка для карточки */
+.card-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  height: fit-content;
+}
+
+.card-link:hover .card {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+.card {
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}

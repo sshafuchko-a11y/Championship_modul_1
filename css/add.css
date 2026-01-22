@@ -1,0 +1,176 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(135deg, #4a6fa5 20%, #4da71f 80%);
+  min-height: 100vh;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.container {
+  max-width: 800px;
+  width: 100%;
+  background: rgba(255,255,255,0.95);
+  border-radius: 24px;
+  box-shadow: 0 20px 60px rgba(106,17,203,0.3);
+  padding: 40px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 10px;
+}
+
+.logo i {
+  font-size: 42px;
+  background: linear-gradient(135deg, #4da71f, #4a6fa5);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.logo h1 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #2d2d2d;
+}
+
+.logo span {
+  color: #4da71f;
+}
+
+.tagline {
+  color: #666;
+  font-size: 18px;
+  font-weight: 300;
+}
+
+.add-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  margin-bottom: 8px;
+  font-weight: 500;
+  color: #333;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  padding: 14px;
+  border: 2px solid #e0e0e0;
+  border-radius: 12px;
+  font-size: 16px;
+  font-family: 'Inter', sans-serif;
+  background: #f8f9fa;
+  transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #4da71f;
+  background: white;
+}
+
+.form-group textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+/* Чекбоксы */
+.checkbox-label {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  cursor: pointer;
+  font-weight: 500;
+  color: #333;
+}
+
+.checkbox-label input {
+  margin-top: 4px;
+  width: 18px;
+  height: 18px;
+}
+
+/* Блок пароля */
+.password-block {
+  display: none;
+}
+
+#register-toggle:checked ~ .password-block {
+  display: block;
+}
+
+/* Фото */
+.photo-upload {
+  border: 2px dashed #ccc;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  background: #fafafa;
+}
+
+.photo-upload .hint {
+  font-size: 13px;
+  color: #888;
+  margin-top: 8px;
+}
+
+/* Ошибки */
+.error-message {
+  color: #d32f2f;
+  font-size: 13px;
+  margin-top: 6px;
+  min-height: 16px;
+  display: none;
+}
+
+/* Согласие */
+.consent-group {
+  margin-top: 10px;
+}
+
+/* Кнопка */
+.btn-submit {
+  background: linear-gradient(135deg, #4a6fa5 20%, #4da71f 80%);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 16px;
+  font: 600 16px 'Inter', sans-serif;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.btn-submit:hover {
+  transform: translateY(-2px);
+}
+
+button a {
+  color: #eee;
+}

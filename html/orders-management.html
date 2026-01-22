@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Модерация — Найдено животное</title>
+  <link rel="stylesheet" href="/css/orders-management.css">
+</head>
+<body>
+
+  <div class="container">
+    <!-- Шапка -->
+    <header class="header">
+      <div class="logo">
+        <h1>Модерация<span> Найдено</span></h1>
+      </div>
+      <p class="tagline">Управление объявлениями о найденных животных</p>
+    </header>
+
+    <!-- Панель управления -->
+    <section class="controls">
+      <div class="control-group">
+        <label for="sort-status">Статус:</label>
+        <select id="sort-status">
+          <option>Все</option>
+          <option selected>На модерации</option>
+          <option>Активно</option>
+          <option>Найдено</option>
+          <option>В архиве</option>
+        </select>
+      </div>
+      <div class="control-group">
+        <label for="sort-date">Сортировка по дате:</label>
+        <select id="sort-date">
+          <option>Сначала новые</option>
+          <option>Сначала старые</option>
+        </select>
+      </div>
+    </section>
+
+    <!-- Объявления -->
+    <section class="ads-list">
+
+      <!-- Объявление 1 -->
+      <div class="ad-card">
+        <div class="ad-header">
+          <div class="status-badge status-moderation">На модерации</div>
+          <div class="date">25.01.2026</div>
+        </div>
+        <div class="ad-body">
+          <img src="/images/orders-management.png/orders-management1.jpg" alt="Щенок" class="ad-image">
+          <div class="ad-content">
+            <div class="contact">
+              <strong>Контакт:</strong> +7 900 246-80-12 (Светлана)
+            </div>
+            <div class="email">
+              <strong>Email:</strong> sveta@example.com
+            </div>
+            <div class="animal-type"><strong>Вид:</strong> Собака (сука, щенок)</div>
+            <div class="district"><strong>Район:</strong> Центральный рынок, ул. Заречная</div>
+            <div class="description">
+              <strong>Описание:</strong> Черно-рыжий щенок, ~2–3 месяца, найден в коробке у рынка.
+            </div>
+            <div class="tattoo"><strong>Клеймо:</strong> нет</div>
+          </div>
+        </div>
+        <div class="ad-actions">
+          <button class="btn-status active">Активно</button>
+          <button class="btn-status found">Найдено</button>
+          <button class="btn-status archived">В архив</button>
+        </div>
+      </div>
+
+      <!-- Объявление 2 -->
+      <div class="ad-card">
+        <div class="ad-header">
+          <div class="status-badge status-moderation">На модерации</div>
+          <div class="date">20.01.2026</div>
+        </div>
+        <div class="ad-body">
+          <img src="/images/orders-management.png/orders-management2.jpg" alt="Кошка" class="ad-image">
+          <div class="ad-content">
+            <div class="contact">
+              <strong>Контакт:</strong> +7 900 765-43-21 (Антон)
+            </div>
+            <div class="email">
+              <strong>Email:</strong> anton@example.com
+            </div>
+            <div class="animal-type"><strong>Вид:</strong> Кошка (самка, молодая)</div>
+            <div class="district"><strong>Район:</strong> Центр, ул. Ленина, 25</div>
+            <div class="description">
+              <strong>Описание:</strong> Рыжая пушистая кошка с белыми лапками, пугливая, дрожала под машиной.
+            </div>
+            <div class="tattoo"><strong>Клеймо:</strong> нет</div>
+          </div>
+        </div>
+        <div class="ad-actions">
+          <button class="btn-status active">Активно</button>
+          <button class="btn-status found">Найдено</button>
+          <button class="btn-status archived">В архив</button>
+        </div>
+      </div>
+
+      <!-- Объявление 3 -->
+      <div class="ad-card">
+        <div class="ad-header">
+          <div class="status-badge status-active">Активно</div>
+          <div class="date">15.01.2026</div>
+        </div>
+        <div class="ad-body">
+          <img src="/images/orders-management.png/orders-management3.jpg" alt="Кот" class="ad-image">
+          <div class="ad-content">
+            <div class="contact">
+              <strong>Контакт:</strong> +7 900 123-45-67 (Мария)
+            </div>
+            <div class="email">
+              <strong>Email:</strong> maria@example.com
+            </div>
+            <div class="animal-type"><strong>Вид:</strong> Кот (самец, взрослый)</div>
+            <div class="district"><strong>Район:</strong> Северный, ул. Сосновая, д. 14</div>
+            <div class="description">
+              <strong>Описание:</strong> Белый, самодельный ошейник из тесьмы, ласковый, приучен к лотку.
+            </div>
+            <div class="tattoo"><strong>Клеймо:</strong> нет</div>
+          </div>
+        </div>
+        <div class="ad-actions">
+          <button class="btn-status moderation">На модерацию</button>
+          <button class="btn-status found">Найдено</button>
+          <button class="btn-status archived">В архив</button>
+        </div>
+      </div>
+
+    </section>
+  </div>
+
+</body>
+</html>

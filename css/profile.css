@@ -1,0 +1,191 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ 
+body {
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(135deg, #4a6fa5 20%, #4da71f 80%);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 20px;
+}
+ 
+.container {
+  max-width: 1200px;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 24px;
+  box-shadow: 0 20px 60px rgba(106, 17, 203, 0.3);
+  padding: 40px;
+}
+ 
+/* Шапка */
+.header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+ 
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 10px;
+}
+ 
+.logo i {
+  font-size: 42px;
+  background: linear-gradient(135deg, #4da71f, #4a6fa5);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+ 
+.logo h1 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #2d2d2d;
+}
+ 
+.logo span {
+  color: #4da71f;
+}
+ 
+/* Профиль */
+.profile-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #2d2d2d;
+  margin: 0 0 20px;
+  text-align: center;
+}
+ 
+.profile-info {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-bottom: 30px;
+}
+ 
+.info-item {
+  background: white;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+}
+ 
+.info-item > span {
+  font-weight: 500;
+  color: #000000;
+  min-width: 100px;
+}
+
+.info-value, .ad-meta, .ad-description {
+  color: #333;
+}
+ 
+.info-value {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  color: #333;
+}
+ 
+.ad-meta {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 8px;
+}
+ 
+.ad-description {
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+ 
+.btn-edit {
+  margin-top: 6px;
+  align-self: flex-start;
+  background: #f0f0f0;
+  border: none;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  color: #555;
+  cursor: pointer;
+}
+ 
+.btn-edit:hover {
+  background: #e0e0e0;
+}
+ 
+/* Объявления */
+.ads-section {
+  margin-top: 40px;
+}
+ 
+.status-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid;
+}
+ 
+.status-active .status-header { border-color: #99cd68; color: #99cd68; }
+.status-moderation .status-header { border-color: #FFA726; color: #FFA726; }
+.status-found .status-header { border-color: #4CAF50; color: #4CAF50; }
+.status-archived .status-header { border-color: #9E9E9E; color: #9E9E9E; }
+ 
+.ad-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  display: flex;
+  gap: 20px;
+}
+ 
+.ad-image {
+  width: 120px;
+  height: 120px;
+  border-radius: 8px;
+  object-fit: cover;
+  background: #f5f5f5;
+}
+ 
+.ad-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+ 
+.btn-action {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 12px;
+  cursor: pointer;
+}
+ 
+.btn-edit-ad {
+  background: #e3f2fd;
+  color: #1976d2;
+}
+ 
+.btn-delete {
+  background: #ffebee;
+  color: #d32f2f;
+}
+ 
+.btn-edit-ad:hover { background: #bbdefb; }
+.btn-delete:hover { background: #ffcdd2; }

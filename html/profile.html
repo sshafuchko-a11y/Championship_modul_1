@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Личный кабинет — Найдено животное</title>
+  <link rel="stylesheet" href="/css/profile.css">
+</head>
+<body>
+ 
+  <div class="container">
+    <!-- Шапка -->
+    <header class="header">
+      <div class="logo">
+        <h1>Найдено<span> Животное</span></h1>
+      </div>
+    </header>
+ 
+    <!-- Личная информация -->
+    <section class="profile-section">
+      <h2 class="profile-title">Мой профиль</h2>
+      <div class="profile-info">
+        <div class="info-item">
+          <span>Телефон</span>
+          <span>+7 900 123-45-67 <button class="btn-edit">Изменить</button></span>
+        </div>
+        <div class="info-item">
+          <span>Email</span>
+          <span>user@example.com <button class="btn-edit">Изменить</button></span>
+        </div>
+        <div class="info-item">
+          <span>Объявлений</span>
+          <span class="info-value">12</span>
+        </div>
+        <div class="info-item">
+          <span>Вернули хозяевам</span>
+          <span class="info-value">5</span>
+        </div>
+        <div class="info-item">
+          <span>Регистрация</span>
+          <span class="info-value">15.03.2024</span>
+        </div>
+        <div class="info-item">
+          <span>Дней на сайте</span>
+          <span class="info-value">312</span>
+        </div>
+      </div>
+    </section>
+ 
+    <!-- Объявления -->
+    <section class="ads-section">
+ 
+      <!-- Активные -->
+      <div class="status-group status-active">
+        <div class="status-header">
+          <h3>Активно</h3>
+        </div>
+        <div class="ad-card">
+          <img src="/images/profile.png/profile1.jpg" alt="Кот" class="ad-image">
+          <div class="ad-content">
+            <div class="ad-meta">Район: Северный, ул. Сосновая, д. 14 | Дата: 15.03.2024</div>
+            <div class="ad-description">Трёхцветная кошка, самодельный ошейник. Очень ласковый, приучен к лотку.</div>
+            <div class="ad-meta">Клеймо: нет</div>
+            <div class="ad-actions">
+              <button class="btn-action btn-edit-ad">Редактировать</button>
+              <button class="btn-action btn-delete">Удалить</button>
+            </div>
+          </div>
+        </div>
+        <div class="ad-card">
+          <img src="/images/profile.png/profile2.jpg" alt="Собака" class="ad-image">
+          <div class="ad-content">
+            <div class="ad-meta">Район: Парк Победы | Дата: 10.03.2024</div>
+            <div class="ad-description">Помесь лабрадора, палевый окрас. Привязана к скамейке с кормом.</div>
+            <div class="ad-meta">Клеймо: АРБ-015</div>
+            <div class="ad-actions">
+              <button class="btn-action btn-edit-ad">Редактировать</button>
+              <button class="btn-action btn-delete">Удалить</button>
+            </div>
+          </div>
+        </div>
+      </div>
+ 
+      <!-- На модерации -->
+      <div class="status-group status-moderation">
+        <div class="status-header">
+          <h3>На модерации</h3>
+        </div>
+        <div class="ad-card">
+          <img src="/images/profile.png/profile3.jpg" alt="Щенок" class="ad-image">
+          <div class="ad-content">
+            <div class="ad-meta">Район: Центральный рынок | Дата: 25.03.2024</div>
+            <div class="ad-description">Черно-рыжий щенок, ~2 месяца, найден в коробке.</div>
+            <div class="ad-meta">Клеймо: нет</div>
+            <div class="ad-actions">
+              <button class="btn-action btn-edit-ad">Редактировать</button>
+              <button class="btn-action btn-delete">Удалить</button>
+            </div>
+          </div>
+        </div>
+        <div class="ad-card">
+          <img src="/images/profile.png/profile4.jpg" alt="Кошка" class="ad-image">
+          <div class="ad-content">
+            <div class="ad-meta">Район: ул. Ленина, 25 | Дата: 20.03.2024</div>
+            <div class="ad-description">Рыжая пушистая кошка, пугливая, дрожала под машиной.</div>
+            <div class="ad-meta">Клеймо: нет</div>
+            <div class="ad-actions">
+              <button class="btn-action btn-edit-ad">Редактировать</button>
+              <button class="btn-action btn-delete">Удалить</button>
+            </div>
+          </div>
+        </div>
+      </div>
+ 
+      <!-- Найдено -->
+      <div class="status-group status-found">
+        <div class="status-header">
+          <h3>Найдено</h3>
+        </div>
+        <div class="ad-card">
+          <img src="/images/profile.png/profile5.jpg" alt="Лиса" class="ad-image">
+          <div class="ad-content">
+            <div class="ad-meta">Район: Пос. Дачный | Дата: 18.03.2024</div>
+            <div class="ad-description">Подросток, дезориентирована, возможно травмирована.</div>
+            <div class="ad-meta">Клеймо: нет (дикое)</div>
+          </div>
+        </div>
+        <div class="ad-card">
+          <img src="/images/profile.png/profile6.jpg" alt="Лиса" class="ad-image">
+          <div class="ad-content">
+            <div class="ad-meta">Район: СНТ "Восход" | Дата: 22.03.2024</div>
+            <div class="ad-description">Взрослая лиса, хромает на переднюю лапу.</div>
+            <div class="ad-meta">Клеймо: нет</div>
+          </div>
+        </div>
+      </div>
+ 
+      <!-- В архиве -->
+      <div class="status-group status-archived">
+        <div class="status-header">
+          <h3>В архиве</h3>
+        </div>
+        <div class="ad-card">
+          <img src="/images/profile.png/profile7.jpg" alt="Пёс" class="ad-image">
+          <div class="ad-content">
+            <div class="ad-meta">Район: Октябрьский | Дата: 05.01.2024</div>
+            <div class="ad-description">Пожилой пёс, потерялся у поликлиники.</div>
+            <div class="ad-meta">Клеймо: Б-778</div>
+          </div>
+        </div>
+        <div class="ad-card">
+          <img src="/images/profile.png/profile8.jpeg" alt="Котёнок" class="ad-image">
+          <div class="ad-content">
+            <div class="ad-meta">Район: Заводской | Дата: 12.12.2023</div>
+            <div class="ad-description">Котёнок, черный, найден в подвале.</div>
+            <div class="ad-meta">Клеймо: нет</div>
+          </div>
+        </div>
+      </div>
+ 
+    </section>
+  </div>
+ 
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Добавить объявление — Найдено Животное</title>
+  <link rel="stylesheet" href="/css/add.css">
+</head>
+<body>
+
+  <div class="container">
+    <!-- Шапка -->
+    <header class="header">
+      <div class="logo">
+        <h1>Найдено<span> Животное</span></h1>
+      </div>
+      <p class="tagline">Добавьте информацию о найденном питомце</p>
+    </header>
+
+    <!-- Форма -->
+    <main class="form-container">
+      <form class="add-form" novalidate>
+
+        <!-- Контакты -->
+        <div class="form-group">
+          <label for="phone">Контактный номер телефона *</label>
+          <input type="tel" id="phone" placeholder="+7 (999) 123-45-67" required>
+          <div class="error-message">Пожалуйста, введите корректный номер телефона</div>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email *</label>
+          <input type="email" id="email" placeholder="user@example.com" required>
+          <div class="error-message">Введите корректный email</div>
+        </div>
+
+        <!-- Регистрация -->
+        <div class="form-group">
+          <label class="checkbox-label">
+            <input type="checkbox" id="register-toggle">
+            <span>Создать аккаунт при добавлении объявления</span>
+          </label>
+        </div>
+
+        <!-- Блок регистрации (показывается без JS!) -->
+        <div class="password-block" id="passwordBlock">
+          <div class="form-group">
+            <label for="password">Пароль *</label>
+            <input type="password" id="password" placeholder="••••••••">
+            <div class="error-message">Минимум 6 символов</div>
+          </div>
+          <div class="form-group">
+            <label for="password-confirm">Подтвердите пароль *</label>
+            <input type="password" id="password-confirm" placeholder="••••••••">
+            <div class="error-message">Пароли не совпадают</div>
+          </div>
+        </div>
+
+        <!-- Основная информация -->
+        <div class="form-group">
+          <label for="animal-type">Вид животного *</label>
+          <select id="animal-type" required>
+            <option value="">— Выберите —</option>
+            <option>Кошка</option>
+            <option>Собака</option>
+            <option>Лиса</option>
+            <option>Другое</option>
+          </select>
+          <div class="error-message">Выберите вид животного</div>
+        </div>
+
+        <!-- Фото (до 3) -->
+        <div class="form-group">
+          <label>Фотографии (макс. 3)</label>
+          <div class="photo-upload">
+            <input type="file" accept="image/*" multiple id="photos">
+            <p class="hint">Можно загрузить до 3 изображений</p>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="description">Описание *</label>
+          <textarea id="description" placeholder="Где и при каких обстоятельствах найдено животное? Порода, кличка, особые приметы..." required></textarea>
+          <div class="error-message">Описание обязательно</div>
+        </div>
+
+        <div class="form-group">
+          <label for="tattoo">Клеймо (если есть)</label>
+          <input type="text" id="tattoo" placeholder="Например: АРБ-015">
+        </div>
+
+        <div class="form-group">
+          <label for="district">Район *</label>
+          <input type="text" id="district" placeholder="Центральный, ул. Ленина" required>
+          <div class="error-message">Укажите район</div>
+        </div>
+
+        <div class="form-group">
+          <label for="found-date">Дата находки *</label>
+          <input type="date" id="found-date" required>
+          <div class="error-message">Укажите дату</div>
+        </div>
+
+        <!-- Согласие -->
+        <div class="form-group consent-group">
+          <label class="checkbox-label">
+            <input type="checkbox" id="consent" required>
+            <span>Согласен на обработку персональных данных *</span>
+          </label>
+          <div class="error-message">Требуется согласие</div>
+        </div>
+
+        <!-- Кнопка -->
+        <button type="submit" class="btn-submit">
+          <a href="/html/index.html">Опубликовать объявление</a>
+        </button>
+
+      </form>
+    </main>
+  </div>
+
+</body>
+</html>

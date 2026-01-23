@@ -157,7 +157,7 @@ body {
 
 /* Кнопка */
 .btn-submit {
-  background: linear-gradient(135deg, #4a6fa5 20%, #4da71f 80%);
+  background: #4da71f;
   color: white;
   border: none;
   border-radius: 12px;

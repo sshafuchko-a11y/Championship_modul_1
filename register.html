@@ -23,11 +23,11 @@
                     <form id="registerForm">
                         <div class="form-group">
                             <label for="registerName">Имя</label>
-                            <input type="text" id="registerName" placeholder="Введите ваше имя" required>
+                            <input type="text" id="registerName" placeholder="Введите ваше имя" minlength="2" maxlength="50" pattern="[А-Яа-яЁёA-Za-z\s]+" required>
                         </div>
                         <div class="form-group">
                             <label for="registerName">Фамилия</label>
-                            <input type="text" id="registerName" placeholder="Введите вашу фамилию" required>
+                            <input type="text" id="registerSurname" placeholder="Введите вашу фамилию" minlength="2" maxlength="50" pattern="[А-Яа-яЁёA-Za-z\s]+" required>
                         </div>
                         <div class="form-group">
                             <label for="registerEmail">Email</label>
@@ -35,25 +35,25 @@
                         </div>
                         <div class="form-group">
                             <label for="registerName">Телефон</label>
-                            <input type="text" id="registerName" placeholder="Введите ваш телефон" required>
+                            <input type="text" id="registerPhone" placeholder="Введите ваш телефон" pattern="[\+]?[0-9]{10,15}" required>
                         </div>
                         <div class="form-group">
                             <label for="registerPassword">Пароль</label>
-                            <input type="password" id="registerPassword" placeholder="••••••••" required>
+                            <input type="password" id="registerPassword" placeholder="••••••••" minlength="6" maxlength="100" required>
                         </div>
                         <div class="form-group">
                             <label for="registerPassword">Повтор пароля</label>
-                            <input type="password" id="registerPassword" placeholder="••••••••" required>
+                            <input type="password" id="registerPasswordConfirm" placeholder="••••••••" required>
                         </div>
                         <label class="checkbox-label">
                             <input type="checkbox" required>
                                 Согласен на обработку персональных данных
                         </label>
                         <button type="submit" class="btn-submit">
-                            <span><a href="/html/login.html">Зарегистрироваться</a></span>
+                            <span><a href="/login.html">Зарегистрироваться</a></span>
                         </button>
                         <div class="form-footer">
-                            <p>Уже есть аккаунт? <a href="/html/login.html">Войти</a></p>
+                            <p>Уже есть аккаунт? <a href="/login.html">Войти</a></p>
                         </div>
                     </form>
                 </div>

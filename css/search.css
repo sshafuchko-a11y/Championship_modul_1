@@ -1,140 +1,205 @@
+/* Общие стили */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  font-family: 'Inter', sans-serif;
-  background: linear-gradient(135deg, #4a6fa5 20%, #4da71f 80%);
+  background-color: #f9f9f9;
+  color: #333;
   min-height: 100vh;
-  padding: 20px;
   display: flex;
-  justify-content: center;
-  align-items: flex-start;
-} 
+  flex-direction: column;
+}
 
 .container {
   max-width: 1200px;
-  width: 100%;
-  background: rgba(255,255,255,0.95);
-  border-radius: 24px;
-  box-shadow: 0 20px 60px rgba(106,17,203,0.3);
-  padding: 40px;
+  margin: 0 auto;
+  padding: 0 16px;
 }
 
-.header {
-  text-align: center;
-  margin-bottom: 30px;
+/* Шапка сайта (копия из style.css) */
+header {
+  background: #4a6fa5;
+  padding: 0;
+}
+
+#main {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 120px;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
 }
 
 .logo {
   display: flex;
   align-items: center;
-  justify-content: center;
-  gap: 15px;
-  margin-bottom: 10px;
+  gap: 8px;
+  color: white;
+  text-decoration: none;
+  font-size: 17px;
+  font-weight: bold;
 }
 
-.logo i {
-  font-size: 42px;
-  background: linear-gradient(135deg, #4da71f, #4a6fa5);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+.logopng {
+  height: 28px;
 }
 
-.logo h1 {
-  font-size: 32px;
-  font-weight: 700;
-  color: #2d2d2d;
+nav ul {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 14px;
 }
 
-.logo span {
-  color: #4da71f;
+nav a {
+  color: #e0e0e0;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.search-center {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.search-input {
+  padding: 5px 8px;
+  font-size: 13px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  min-width: 140px;
+  background: white;
+}
+
+.btn {
+  padding: 5px 10px;
+  font-size: 13px;
+  background: #2ecc71;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Заголовок страницы */
+.page-title {
+  text-align: center;
+  margin: 24px 0 16px;
+  font-size: 26px;
+  color: #333;
+}
+
+/* Форма поиска */
+.search-form-section {
+  background: #f0f4f8;
+  padding: 24px 0;
+  margin-bottom: 28px;
+  text-align: center;
 }
 
 .search-form {
   display: flex;
-  gap: 12px;
+  gap: 10px;
   flex-wrap: wrap;
-  margin-bottom: 30px;
-}
-
-.search-form input,
-.search-form select,
-.search-form .btn {
-  padding: 12px 16px;
-  border: 2px solid #e0e0e0;
-  border-radius: 12px;
-  font-family: 'Inter', sans-serif;
-  font-size: 15px;
+  justify-content: center;
+  max-width: 560px;
+  margin: 0 auto;
 }
 
 .search-form input,
 .search-form select {
-  background: white;
-  min-width: 180px;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+  width: 100%;
+  min-width: 160px;
 }
 
 .search-form .btn {
-  background: linear-gradient(135deg, #4a6fa5 20%, #4da71f 80%);
+  padding: 8px 16px;
+  font-size: 14px;
+  background: #4da71f; /* как в форме поиска на index.html */
   color: white;
   border: none;
-  font-weight: 600;
+  border-radius: 4px;
   cursor: pointer;
+  font-weight: bold;
 }
 
+/* Результаты */
 .results-section h2 {
-  margin-bottom: 20px;
+  text-align: center;
+  margin-bottom: 16px;
   font-size: 22px;
-  color: #2d2d2d;
 }
 
 .results-table {
   width: 100%;
   border-collapse: collapse;
-  margin-bottom: 30px;
-  font-size: 14px;
+  margin-bottom: 24px;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
 }
 
 .results-table th,
 .results-table td {
-  padding: 14px;
+  padding: 12px;
   text-align: left;
-  border-bottom: 1px solid #acacac;
-  border-left: 1px solid #acacac;
-  border-right: 1px solid #acacac;
-  border-top: 1px solid #acacac;
+  border-bottom: 1px solid #eee;
 }
 
 .results-table th {
-  background: #f8f9fa;
+  background-color: #f8f9fa;
   font-weight: 600;
   color: #333;
+  font-size: 14px;
 }
 
 .results-table img {
-  width: 80px;
-  height: 80px;
+  width: 70px;
+  height: 70px;
   object-fit: cover;
-  border-radius: 8px;
-  background: #f5f5f5;
+  border-radius: 6px;
 }
 
+/* Пагинация */
 .pagination {
   display: flex;
-  gap: 8px;
   justify-content: center;
+  gap: 6px;
   flex-wrap: wrap;
+  margin-bottom: 20px;
 }
 
 .page-link {
-  padding: 8px 14px;
+  padding: 6px 12px;
   text-decoration: none;
-  color: #2c2c2c;
+  color: #333;
   border: 1px solid #ddd;
-  border-radius: 6px;
-  font-size: 14px;
+  border-radius: 4px;
+  font-size: 13px;
 }
 
 .page-link.active,
@@ -142,4 +207,130 @@ body {
   background: #4a6fa5;
   color: white;
   border-color: #4a6fa5;
+}
+
+/* Подвал (footer) */
+footer {
+  background-color: #2c3e50;
+  color: white;
+  padding: 20px 0;
+  margin-top: auto;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.footer-contact p {
+  margin: 4px 0;
+  font-size: 14px;
+}
+
+.footer-contact a {
+  color: #eee;
+  text-decoration: none;
+}
+
+.footer-nav ul {
+  list-style: none;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.footer-nav a {
+  color: #ddd;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  #main {
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px 12px;
+  }
+
+  .header-left, nav, .search-center {
+    width: 100%;
+    text-align: center;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .search-center {
+    justify-content: center;
+  }
+
+  .search-input {
+    width: 160px;
+    font-size: 13px;
+  }
+
+  .search-form {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .search-form input,
+  .search-form select,
+  .search-form .btn {
+    width: 100%;
+    max-width: 280px;
+  }
+
+  /* Адаптивная таблица */
+  .results-table,
+  .results-table thead,
+  .results-table tbody,
+  .results-table th,
+  .results-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .results-table thead tr {
+    position: absolute;
+    top: -9999px;
+    left: -9999px;
+  }
+
+  .results-table tr {
+    margin-bottom: 20px;
+    padding: 12px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    background: white;
+  }
+
+  .results-table td {
+    text-align: right;
+    padding-left: 50%;
+    position: relative;
+    border: none;
+    padding-top: 8px;
+    padding-bottom: 8px;
+  }
+
+  .results-table td::before {
+    content: attr(data-label);
+    position: absolute;
+    left: 12px;
+    top: 12px;
+    font-weight: bold;
+    color: #333;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    align-items: center;
+  }
 }

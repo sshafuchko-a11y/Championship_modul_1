@@ -194,6 +194,11 @@ nav a {
   margin-bottom: 8px;
 }
 
+.fact-icon img {
+  width: 70px;
+  height: 70px;
+}
+
 .fact-item p {
   font-size: 14px;
   line-height: 1.4;
